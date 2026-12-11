@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- =========================================================================
+       DOCUMENT METADATA & FONTS
+       Maps to: Core Voxelera Web UI (No JavaScript — Pure HTML5 & CSS3)
+       ========================================================================= -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOXELERA — Where Influence Becomes Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- =========================================================================
+       AMBIENT BACKGROUND EFFECTS (Pure CSS glowing orbs & subtle grid)
+       ========================================================================= -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- =========================================================================
+       SECTION 1: STICKY GLASSMORPHISM NAVIGATION BAR
+       Maps to: Global Navigation across all 4 Voxelera Portals
+       ========================================================================= -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <!-- Brand Logo -->
+      <a href="#top" class="brand-logo">
+        <span class="logo-mark" aria-hidden="true">V</span>
+        <span class="logo-text">VOXELERA</span>
+      </a>
+
+      <!-- Primary Navigation Links -->
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#portals">4 Portals</a>
+        <a href="#live-launches">Live Launches</a>
+        <a href="#ai-matching">AI &amp; Virtual</a>
+        <a href="#roadmap">Roadmap</a>
+      </nav>
+
+      <!-- Action Buttons (Styled links — no JS required) -->
+      <div class="nav-actions">
+        <a href="#portals" class="btn btn-ghost">Sign In</a>
+        <a href="#portals" class="btn btn-primary">Start Campaign</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- =======================================================================
+         SECTION 2: HERO SECTION & INTERACTIVE PLATFORM PREVIEW
+         Maps to: Pitch Overview — Value Proposition & Dual Service Lines
+         ======================================================================= -->
+    <section class="hero container">
+      <div class="hero-content">
+        <div class="eyebrow-badge">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          AI-Recommended &middot; Team-Managed Platform
+        </div>
+
+        <h1 class="hero-title">
+          Where <span class="gradient-text">Influence</span> Becomes
+          <span class="gradient-text-alt">Experience</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          An AI-powered ecosystem connecting <strong>brands</strong>,
+          <strong>human creators</strong>, <strong>virtual influencers</strong>,
+          and <strong>audiences</strong> &mdash; from data-backed campaign
+          planning to unforgettable live product launches.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#portals" class="btn btn-primary btn-lg">
+            Explore the 4 Portals
+            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a href="#live-launches" class="btn btn-outline btn-lg">
+            View Live Launches
+          </a>
+        </div>
+
+        <!-- Quick Platform Metrics Row -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-value">4</span>
+            <span class="stat-label">Connected Portals</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-value">Human + AI</span>
+            <span class="stat-label">Creator Mix</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Auditable &amp; Verified</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Right Visual: Glassmorphic AI & Live Launch Preview Card -->
+      <div class="hero-visual">
+        <div class="glass-card preview-card float-slow">
+          <div class="preview-header">
+            <span class="preview-tag">AI Strategy Preview</span>
+            <span class="freshness-badge">Synced &middot; 2m ago</span>
+          </div>
+
+          <div class="creator-match-row">
+            <div class="avatar avatar-human">AR</div>
+            <div class="match-info">
+              <h4>Aarav Rao <span class="role-pill">Human Creator</span></h4>
+              <p>Tech &amp; Lifestyle &middot; YouTube + Reels</p>
+            </div>
+            <div class="match-score">
+              <span class="score-num">96%</span>
+              <span class="score-label">Fit</span>
+            </div>
+          </div>
+
+          <div class="creator-match-row">
+            <div class="avatar avatar-virtual">NX</div>
+            <div class="match-info">
+              <h4>Nova-X <span class="role-pill virtual">AI Virtual</span></h4>
+              <p>3D Fashion &middot; Licensed &amp; Disclosed</p>
+            </div>
+            <div class="match-score">
+              <span class="score-num">92%</span>
+              <span class="score-label">Fit</span>
+            </div>
+          </div>
+
+          <div class="preview-divider"></div>
+
+          <div class="live-mini-banner">
+            <div class="live-pill">
+              <span class="live-dot" aria-hidden="true"></span>
+              LIVE DROP
+            </div>
+            <div class="live-mini-text">
+              <strong>Limited Edition Launch</strong>
+              <span>1,240 watching &middot; Fixed-price &amp; Auction ready</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 3: INFINITE CAPABILITY MARQUEE
+         Maps to: Supported Channels & Core Capabilities (Pure CSS Animation)
+         ======================================================================= -->
+    <section class="marquee-section" aria-label="Platform Capabilities">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>AI Creator Matching</span>
+          <span>&bull;</span>
+          <span>Human Influencers</span>
+          <span>&bull;</span>
+          <span>Virtual Creators</span>
+          <span>&bull;</span>
+          <span>Live Product Launches</span>
+          <span>&bull;</span>
+          <span>Fixed-Price Drops</span>
+          <span>&bull;</span>
+          <span>Server-Validated Auctions</span>
+          <span>&bull;</span>
+          <span>Verified Social Analytics</span>
+          <span>&bull;</span>
+          <span>Role-Based Audit Trails</span>
+          <span>&bull;</span>
+        </div>
+        <!-- Duplicate group for seamless infinite CSS scroll -->
+        <div class="marquee-group" aria-hidden="true">
+          <span>AI Creator Matching</span>
+          <span>&bull;</span>
+          <span>Human Influencers</span>
+          <span>&bull;</span>
+          <span>Virtual Creators</span>
+          <span>&bull;</span>
+          <span>Live Product Launches</span>
+          <span>&bull;</span>
+          <span>Fixed-Price Drops</span>
+          <span>&bull;</span>
+          <span>Server-Validated Auctions</span>
+          <span>&bull;</span>
+          <span>Verified Social Analytics</span>
+          <span>&bull;</span>
+          <span>Role-Based Audit Trails</span>
+          <span>&bull;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 4: HOW VOXELERA WORKS (3-PILLAR OPERATING MODEL)
+         Maps to: Pitch Overview — AI Recommends / Team Coordinates / People Connect
+         ======================================================================= -->
+    <section id="how-it-works" class="section container">
+      <div class="section-header">
+        <span class="section-kicker">Operating Model</span>
+        <h2>AI Speed Meets Human Judgement</h2>
+        <p>
+          AI handles discovery, metric normalisation, and creator-mix planning,
+          while our operations team and brands stay in control of every approval.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Pillar 1 -->
+        <article class="glass-card feature-card">
+          <div class="step-num">01</div>
+          <h3>AI Recommends</h3>
+          <p>
+            Analyses brand briefs, budget, target audience, and authorised
+            social metrics to rank human &amp; virtual creators with explainable
+            fit scores.
+          </p>
+          <ul class="mini-list">
+            <li>Brief extraction &amp; constraint check</li>
+            <li>Cross-channel creator mix</li>
+            <li>Stale or estimated data flagging</li>
+          </ul>
+        </article>
+
+        <!-- Pillar 2 -->
+        <article class="glass-card feature-card">
+          <div class="step-num">02</div>
+          <h3>Our Team Coordinates</h3>
+          <p>
+            Campaign and launch managers review AI recommendations, send
+            invitations, manage content approvals, and monitor live events.
+          </p>
+          <ul class="mini-list">
+            <li>Human override with logged reasons</li>
+            <li>Versioned commercial proposals</li>
+            <li>Real-time moderation &amp; support</li>
+          </ul>
+        </article>
+
+        <!-- Pillar 3 -->
+        <article class="glass-card feature-card">
+          <div class="step-num">03</div>
+          <h3>People Connect</h3>
+          <p>
+            Brands, creators, and audiences meet in one transparent ecosystem
+            for content collaborations and interactive live-commerce launches.
+          </p>
+          <ul class="mini-list">
+            <li>Clear deliverable &amp; payout tracking</li>
+            <li>Interactive livestreams &amp; Q&amp;A</li>
+            <li>Brand-owned stock &amp; fulfilment</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 5: FOUR CONNECTED PORTALS (PURE CSS RADIO-TAB SWITCHER)
+         Maps to: Sections 3, 4, 5, 9 & 10 of User Stories v1.0 (Zero JS!)
+         ======================================================================= -->
+    <section id="portals" class="section container">
+      <div class="section-header">
+        <span class="section-kicker">Platform Architecture</span>
+        <h2>Four Connected Experiences</h2>
+        <p>
+          Click any portal below to inspect its workflows. Built with pure CSS
+          radio tabs &mdash; zero JavaScript required.
+        </p>
+      </div>
+
+      <div class="portal-tabs-wrapper">
+        <!-- Hidden Radio Inputs controlling tab state -->
+        <input type="radio" name="portal-tab" id="tab-brand" class="tab-input" checked />
+        <input type="radio" name="portal-tab" id="tab-influencer" class="tab-input" />
+        <input type="radio" name="portal-tab" id="tab-audience" class="tab-input" />
+        <input type="radio" name="portal-tab" id="tab-admin" class="tab-input" />
+
+        <!-- Tab Labels -->
+        <div class="tab-bar" role="tablist" aria-label="Voxelera Portals">
+          <label for="tab-brand" class="tab-btn">Brand Portal</label>
+          <label for="tab-influencer" class="tab-btn">Influencer Portal</label>
+          <label for="tab-audience" class="tab-btn">Audience Portal</label>
+          <label for="tab-admin" class="tab-btn">Admin &amp; Ops Portal</label>
+        </div>
+
+        <!-- Tab Panels -->
+        <div class="tab-panels">
+
+          <!-- PANEL 1: BRAND PORTAL -->
+          <div class="glass-card tab-panel panel-brand">
+            <div class="panel-grid">
+              <div>
+                <span class="portal-badge badge-indigo">US-BR-001 &ndash; US-BR-016</span>
+                <h3>Brand Portal</h3>
+                <p>
+                  A dedicated workspace for verified companies to submit campaign
+                  briefs or product launch requests, review AI-backed proposals,
+                  approve deliverables, and track ROI.
+                </p>
+                <div class="feature-pills">
+                  <span>Workspace &amp; Team Roles</span>
+                  <span>Draft &amp; Brief Builder</span>
+                  <span>Proposal Versioning</span>
+                  <span>Content Review</span>
+                  <span>Invoices &amp; Attribution</span>
+                </div>
+              </div>
+              <div class="panel-checklist">
+                <h4>Key Brand Workflows</h4>
+                <ul>
+                  <li>Verify business &amp; invite team with RBAC roles</li>
+                  <li>Choose Influencer Campaign or Product Launch</li>
+                  <li>Inspect AI creator fit, assumptions &amp; estimated costs</li>
+                  <li>Approve or request revisions on creator deliverables</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- PANEL 2: INFLUENCER PORTAL -->
+          <div class="glass-card tab-panel panel-influencer">
+            <div class="panel-grid">
+              <div>
+                <span class="portal-badge badge-cyan">US-IN-001 &ndash; US-VAI-005</span>
+                <h3>Human &amp; Virtual Influencer Portal</h3>
+                <p>
+                  Empowers human creators and AI virtual-influencer managers to
+                  connect authorised social accounts, manage availability and
+                  indicative rates, submit drafts, and track payouts.
+                </p>
+                <div class="feature-pills">
+                  <span>Authorised OAuth Sync</span>
+                  <span>Availability &amp; Rates</span>
+                  <span>Briefs &amp; Usage Rights</span>
+                  <span>Virtual AI Governance</span>
+                  <span>Payout Tracking</span>
+                </div>
+              </div>
+              <div class="panel-checklist">
+                <h4>Key Creator Workflows</h4>
+                <ul>
+                  <li>View connection health &amp; last analytics refresh</li>
+                  <li>Accept or decline invitations before deadlines</li>
+                  <li>Upload draft content &amp; respond to revision notes</li>
+                  <li>Configure virtual creator licences &amp; AI disclosures</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- PANEL 3: AUDIENCE PORTAL -->
+          <div class="glass-card tab-panel panel-audience">
+            <div class="panel-grid">
+              <div>
+                <span class="portal-badge badge-rose">US-AUD-001 &ndash; US-AUD-008</span>
+                <h3>Audience &amp; Live Commerce Portal</h3>
+                <p>
+                  Turns product launches from passive ads into interactive live
+                  events where fans watch streams, ask questions, join limited
+                  drops, and place server-validated bids.
+                </p>
+                <div class="feature-pills">
+                  <span>Launch Discovery</span>
+                  <span>Timezone Reminders</span>
+                  <span>Moderated Live Chat</span>
+                  <span>Fixed-Price Drops</span>
+                  <span>Fair Live Auctions</span>
+                </div>
+              </div>
+              <div class="panel-checklist">
+                <h4>Key Audience Workflows</h4>
+                <ul>
+                  <li>Browse upcoming &amp; live creator-led launches</li>
+                  <li>Register for events &amp; receive timezone-aware alerts</li>
+                  <li>Participate in moderated chat &amp; Q&amp;A during streams</li>
+                  <li>Complete checkout via brand or integrated provider</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- PANEL 4: ADMIN & OPS PORTAL -->
+          <div class="glass-card tab-panel panel-admin">
+            <div class="panel-grid">
+              <div>
+                <span class="portal-badge badge-violet">US-AD-001 &ndash; US-FIN-006</span>
+                <h3>Admin, Operations &amp; Finance Portal</h3>
+                <p>
+                  The command centre for internal staff to verify brands and
+                  creators, triage request queues, override AI matches, moderate
+                  live events, and reconcile finances.
+                </p>
+                <div class="feature-pills">
+                  <span>Work Queues &amp; Triage</span>
+                  <span>AI Override Audit</span>
+                  <span>Live Event Monitor</span>
+                  <span>Finance &amp; Payouts</span>
+                  <span>Immutable Audit Logs</span>
+                </div>
+              </div>
+              <div class="panel-checklist">
+                <h4>Key Operations Workflows</h4>
+                <ul>
+                  <li>Assign campaign &amp; launch managers by workload</li>
+                  <li>Inspect AI score rationale before sending proposals</li>
+                  <li>Escalate live stream or auction incidents in real time</li>
+                  <li>Reconcile platform fees, creator payouts &amp; refunds</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 6: LIVE PRODUCT LAUNCHES & COMMERCE SHOWCASE
+         Maps to: Section 8 (US-LA-001 to US-LA-014) — Drops & Auctions
+         ======================================================================= -->
+    <section id="live-launches" class="section container">
+      <div class="section-header">
+        <span class="section-kicker">Service Line 02</span>
+        <h2>Product Launches &amp; Live Commerce</h2>
+        <p>
+          Creator-hosted livestreams with moderated engagement, limited
+          fixed-price drops, and optional server-validated auctions.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <!-- Live Fixed-Price Drop Card -->
+        <article class="glass-card launch-card">
+          <div class="launch-top">
+            <span class="live-pill">
+              <span class="live-dot" aria-hidden="true"></span>
+              LIVE NOW
+            </span>
+            <span class="launch-type">Fixed-Price Drop</span>
+          </div>
+          <h3>AeroPulse X1 Limited Edition</h3>
+          <p class="launch-meta">
+            Hosted by <strong>Aarav Rao</strong> &middot; Brand:
+            <strong>PulseAudio</strong>
+          </p>
+          <p class="launch-desc">
+            Interactive hands-on showcase with live Q&amp;A. Availability is
+            verified against the brand's authorised inventory before checkout.
+          </p>
+          <div class="launch-footer">
+            <div class="price-block">
+              <span class="price-label">Drop Price</span>
+              <span class="price-value">&#8377;4,999</span>
+            </div>
+            <a href="#portals" class="btn btn-primary">Join Livestream</a>
+          </div>
+        </article>
+
+        <!-- Scheduled Auction Launch Card -->
+        <article class="glass-card launch-card">
+          <div class="launch-top">
+            <span class="upcoming-pill">UPCOMING &middot; 19:30 IST</span>
+            <span class="launch-type auction">Live Auction</span>
+          </div>
+          <h3>Nova-X Digital Couture Capsule #01</h3>
+          <p class="launch-meta">
+            Hosted by <strong>Nova-X (AI Virtual)</strong> &middot; Brand:
+            <strong>Atelier Neo</strong>
+          </p>
+          <p class="launch-desc">
+            Configured with atomic server-side bid ordering, transparent
+            increments, tie-break rules, and clear payment deadlines.
+          </p>
+          <div class="launch-footer">
+            <div class="price-block">
+              <span class="price-label">Starting Bid</span>
+              <span class="price-value">&#8377;12,000</span>
+            </div>
+            <a href="#portals" class="btn btn-outline">Set Reminder</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 7: AI MATCHING & VIRTUAL INFLUENCER GOVERNANCE
+         Maps to: Section 5 (US-VAI) & Section 6 (US-AI)
+         ======================================================================= -->
+    <section id="ai-matching" class="section container">
+      <div class="grid-2">
+        <!-- Left Card: Explainable AI Matching -->
+        <div class="glass-card detail-card">
+          <span class="section-kicker">Section 6 &middot; AI Engine</span>
+          <h3>Explainable Creator Scoring</h3>
+          <p>
+            Every recommendation shows its factor breakdown and data freshness
+            &mdash; missing metrics are never fabricated.
+          </p>
+
+          <div class="progress-list">
+            <div class="progress-item">
+              <div class="progress-head">
+                <span>Audience &amp; Geo Fit</span>
+                <span>96%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill fill-indigo" style="width: 96%"></div>
+              </div>
+            </div>
+
+            <div class="progress-item">
+              <div class="progress-head">
+                <span>Engagement Authenticity</span>
+                <span>91%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill fill-cyan" style="width: 91%"></div>
+              </div>
+            </div>
+
+            <div class="progress-item">
+              <div class="progress-head">
+                <span>Budget &amp; Format Alignment</span>
+                <span>88%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill fill-violet" style="width: 88%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Card: Virtual Influencer Rights & Disclosures -->
+        <div class="glass-card detail-card">
+          <span class="section-kicker">Section 5 &middot; Virtual Creators</span>
+          <h3>Rights, Licences &amp; AI Disclosure</h3>
+          <p>
+            AI-generated virtual influencers operate under strict rights
+            management, human content approval, and jurisdictional disclosures.
+          </p>
+
+          <div class="governance-grid">
+            <div class="gov-item">
+              <strong>Asset &amp; Likeness Rights</strong>
+              <span>Expiry dates &amp; prohibited topics enforced automatically.</span>
+            </div>
+            <div class="gov-item">
+              <strong>Human Approval Gate</strong>
+              <span>Generated scripts &amp; media require reviewer sign-off.</span>
+            </div>
+            <div class="gov-item">
+              <strong>Transparent Labelling</strong>
+              <span>Public-facing AI creator badges recorded per campaign.</span>
+            </div>
+            <div class="gov-item">
+              <strong>Audit History</strong>
+              <span>Every override, approval, and disclosure is timestamped.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SECTION 8: 4-PHASE RELEASE ROADMAP (13-PERSON TEAM PLAN)
+         Maps to: Section 14 (Suggested Release Priorities)
+         ======================================================================= -->
+    <section id="roadmap" class="section container">
+      <div class="section-header">
+        <span class="section-kicker">Delivery Plan</span>
+        <h2>Phased Release Roadmap</h2>
+        <p>
+          Structured so our 13-person team can ship a rock-solid MVP first, then
+          layer AI, live commerce, and auctions cleanly.
+        </p>
+      </div>
+
+      <div class="grid-4">
+        <article class="glass-card phase-card phase-active">
+          <span class="phase-tag">Phase 1 &middot; MVP</span>
+          <h4>Core Platform</h4>
+          <p>
+            Accounts &amp; RBAC, Brand &amp; Creator onboarding, Admin queues,
+            manual proposals, notifications &amp; audit trail.
+          </p>
+        </article>
+
+        <article class="glass-card phase-card">
+          <span class="phase-tag">Phase 2 &middot; AI</span>
+          <h4>Matching &amp; Analytics</h4>
+          <p>
+            Authorised Instagram/YouTube sync, normalised metrics, AI creator
+            mix, deliverables &amp; reporting.
+          </p>
+        </article>
+
+        <article class="glass-card phase-card">
+          <span class="phase-tag">Phase 3 &middot; Live</span>
+          <h4>Live Commerce</h4>
+          <p>
+            Product launch requests, event pages, livestream integration,
+            moderated chat, fixed-price drops &amp; checkout.
+          </p>
+        </article>
+
+        <article class="glass-card phase-card">
+          <span class="phase-tag">Phase 4 &middot; Scale</span>
+          <h4>Auctions &amp; Virtual AI</h4>
+          <p>
+            Server-validated auctions, automated creator payouts, podcast
+            integrations &amp; AI virtual creator workflows.
+          </p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       SECTION 9: FOOTER
+       Maps to: Project Attribution & Quick Navigation
+       ========================================================================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#top" class="brand-logo">
+          <span class="logo-mark" aria-hidden="true">V</span>
+          <span class="logo-text">VOXELERA</span>
+        </a>
+        <p class="footer-note">
+          Where Influence Becomes Experience &mdash; Presented by Voxelera Team
+          (13-Member Capstone Group).
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#how-it-works">Operating Model</a>
+        <a href="#portals">4 Portals</a>
+        <a href="#live-launches">Live Launches</a>
+        <a href="#roadmap">Roadmap</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
